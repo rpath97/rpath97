@@ -24,6 +24,11 @@ Job-search workflow application built with **React, Vite, Tailwind CSS and Supab
 - Row Level Security
 - Automated checks and no-login demo mode
 
+### [Bedside Entertainment System](https://github.com/rpath97/bedside-entertainment-demo)
+Browser-based portfolio demo showcasing responsive UI, JavaScript interactions, Canvas animation, Web Audio and simulated device workflows.
+
+**[Live Demo](https://bedside-entertainment-demo.onrender.com)**
+
 ### [Software Engineering Portfolio](https://github.com/rpath97/ryan-pathirana-portfolio)
 Portfolio showcasing selected software engineering projects, commercial experience and technical skills.
 
